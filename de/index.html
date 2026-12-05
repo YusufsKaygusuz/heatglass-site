@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- seo:start (scripts/build-site.py) -->
+<title>Mac Temperatur anzeigen – Live-Wärmekarte | Heatglass</title>
+<meta name="description" content="Zeigen Sie die Temperatur Ihres Mac an: jeder Sensor auf einer Live-Wärmekarte. Finden Sie die App, die Ihr MacBook erhitzt, und behalten Sie Lüfter und Akku im Blick. Kostenlos.">
+<link rel="canonical" href="https://heatglass.app/de/">
+<link rel="alternate" hreflang="en" href="https://heatglass.app/">
+<link rel="alternate" hreflang="tr" href="https://heatglass.app/tr/">
+<link rel="alternate" hreflang="de" href="https://heatglass.app/de/">
+<link rel="alternate" hreflang="fr" href="https://heatglass.app/fr/">
+<link rel="alternate" hreflang="es" href="https://heatglass.app/es/">
+<link rel="alternate" hreflang="x-default" href="https://heatglass.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heatglass">
+<meta property="og:url" content="https://heatglass.app/de/">
+<meta property="og:title" content="Mac Temperatur anzeigen – Live-Wärmekarte | Heatglass">
+<meta property="og:description" content="Die Wärme Ihres Mac live auf einer Wärmekarte und mit Pro in der Notch. Sehen Sie, welche App ihn am stärksten fordert. Kostenlos laden.">
+<meta property="og:image" content="https://heatglass.app/img/share-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mac Temperatur anzeigen – Live-Wärmekarte | Heatglass">
+<meta name="twitter:description" content="Die Wärme Ihres Mac live auf einer Wärmekarte und mit Pro in der Notch. Sehen Sie, welche App ihn am stärksten fordert. Kostenlos laden.">
+<meta name="twitter:image" content="https://heatglass.app/img/share-de.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://heatglass.app/#app","name":"Heatglass","url":"https://heatglass.app/de/","description":"Zeigen Sie die Temperatur Ihres Mac an: jeder Sensor auf einer Live-Wärmekarte. Finden Sie die App, die Ihr MacBook erhitzt, und behalten Sie Lüfter und Akku im Blick. Kostenlos.","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 14 or later, Apple silicon","inLanguage":["en","tr","de","fr","es"],"image":"https://heatglass.app/img/share-de.jpg","screenshot":"https://heatglass.app/img/window-de.webp","downloadUrl":"https://heatglass.app/de/","isAccessibleForFree":true,"offers":[{"@type":"Offer","name":"Heatglass","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Heatglass Pro","price":"19.99","priceCurrency":"USD"}],"publisher":{"@id":"https://heatglass.app/#org"}},{"@type":"Organization","@id":"https://heatglass.app/#org","name":"Heatglass","url":"https://heatglass.app/","logo":"https://heatglass.app/icon-192.png","email":"support@heatglass.app"},{"@type":"WebSite","@id":"https://heatglass.app/#site","name":"Heatglass","url":"https://heatglass.app/","inLanguage":["en","tr","de","fr","es"]},{"@type":"FAQPage","@id":"https://heatglass.app/de/#faq","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie zeige ich die Temperatur meines Mac an?","acceptedAnswer":{"@type":"Answer","text":"Öffnen Sie Heatglass. Der heißeste Bereich steht in der Menüleiste neben der Uhr, und das Fenster zeigt jeden Sensor, die Lüfter und die Batterie live auf einer Zeichnung des Inneren Ihres Mac. Kostenlos."}},{"@type":"Question","name":"Auf welchen Macs läuft es?","acceptedAnswer":{"@type":"Answer","text":"Auf Macs mit Apple Silicon (M1 und neuer) mit macOS 14 Sonoma oder neuer. Intel-Macs werden nicht unterstützt. Die App gibt es auf Deutsch, Englisch, Türkisch, Französisch und Spanisch, hell oder dunkel."}},{"@type":"Question","name":"Kann es meine Lüfter verändern oder meinem Mac schaden?","acceptedAnswer":{"@type":"Answer","text":"Nein. Heatglass liest nur Sensoren. Es kann keine Lüfterdrehzahlen oder Grenzen setzen, und macOS lehnt solche Anfragen normaler Apps ohnehin ab."}},{"@type":"Question","name":"Was sendet es ins Internet?","acceptedAnswer":{"@type":"Answer","text":"Beim Start und einmal täglich fragt es GitHub, ob es eine neue Version gibt (abschaltbar), und lädt sie nur, wenn Sie auf Aktualisieren klicken. Mit Pro prüft es Ihre Lizenz beim Start und einmal täglich und sendet nur den Lizenzeintrag und einen Code für Ihren Mac (ein nicht umkehrbarer Hash, nicht die Seriennummer). Diese Website zählt Besuche mit Cloudflare Web Analytics – ohne Cookies, ohne personenbezogene Daten."}},{"@type":"Question","name":"Wie kaufe ich Pro?","acceptedAnswer":{"@type":"Answer","text":"Öffnen Sie in Heatglass Einstellungen → Heatglass Pro und klicken Sie auf Pro kaufen. Bezahlen Sie auf der Seite von Polar; danach schaltet sich Pro auf diesem Mac von selbst ein. Es gibt keinen Schlüssel zum Kopieren."}},{"@type":"Question","name":"Ich habe einen neuen Mac. Kann ich Pro umziehen?","acceptedAnswer":{"@type":"Answer","text":"Ja, selbst. Wählen Sie auf dem neuen Mac unter Einstellungen → Heatglass Pro „Von einem anderen Mac übertragen“ und fügen Sie Ihren Lizenzschlüssel ein; er steht auf dem alten Mac unter Einstellungen → Heatglass Pro. Danach schaltet sich Pro auf dem alten Mac ab. Bei einer Neuinstallation von macOS auf demselben Mac ist das nicht nötig: Pro kommt von selbst zurück."}},{"@type":"Question","name":"Wer wickelt die Zahlung ab?","acceptedAnswer":{"@type":"Answer","text":"Polar als Händler (Merchant of Record). Polar verarbeitet die Karte, berechnet die richtige Steuer für Ihr Land und stellt die Rechnung aus."}},{"@type":"Question","name":"Etwas stimmt nicht. Wo frage ich?","acceptedAnswer":{"@type":"Answer","text":"Sehen Sie auf der Support-Seite nach oder schreiben Sie an support@heatglass.app."}},{"@type":"Question","name":"Warum wird mein MacBook heiß?","acceptedAnswer":{"@type":"Answer","text":"Meist hält eine einzige App den Chip beschäftigt: ein Browser-Tab, eine Synchronisierung, ein Export. Heatglass Pro ordnet die Apps nach ihrem Anteil an der Last, so ist die Ursache sofort klar. Wärme allein ist bei Apple Silicon normal; die Skala oben zeigt, was üblich ist."}}]}]}</script>
+<!-- seo:end -->
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=20261205135215">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" data-nav>
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Heatglass">
+      <img src="/img/icon.webp" width="28" height="28" alt="">
+      <span>Heatglass</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#features" data-i18n="navFeatures">Funktionen</a>
+      <a href="#normal" data-i18n="navNormal">Ist das normal?</a>
+      <a href="#pricing" data-i18n="navPricing">Preise</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <label class="lang">
+        <span class="sr">Language</span>
+        <select data-lang-select aria-label="Language">
+          <option value="en">English</option>
+          <option value="tr">Türkçe</option>
+          <option value="de" selected>Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+        </select>
+      </label>
+      <a class="btn btn-primary btn-sm" data-download href="https://github.com/YusufsKaygusuz/Heatglass-releases/releases/latest" data-i18n="navDownload">Laden</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-copy">
+    <h1 class="hero-in"><span class="kicker" data-i18n="heroKicker">Mac-Temperaturanzeige</span> <span data-i18n-html="heroTitle">Sehen Sie die <span class="heat-text">Wärme</span> in Ihrem Mac.</span></h1>
+    <p class="hero-lead hero-in" data-i18n="heroLead">Heatglass liest jeden Temperatursensor Ihres Mac und zeichnet die Werte live auf eine Ansicht der Bauteile im Inneren. Es liest nur. Es ändert nie etwas.</p>
+    <div class="hero-cta hero-in">
+      <a class="btn btn-primary btn-lg" data-download href="https://github.com/YusufsKaygusuz/Heatglass-releases/releases/latest">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+        <span data-i18n="heroDownload">Kostenlos laden</span>
+      </a>
+      <a class="btn btn-ghost btn-lg" href="#pricing"><span data-i18n="heroPro">Pro holen</span> <span class="muted" data-price>$19.99</span></a>
+    </div>
+    <p class="hero-meta hero-in" data-i18n="heroMeta">macOS 14 oder neuer · Apple Silicon · Version 1.0</p>
+  </div>
+
+  <div class="container hero-stage">
+    <div class="mac hero-rise" data-tour>
+      <div class="mac-lid">
+        <div class="mac-screen">
+          <div class="mac-bar" aria-hidden="true">
+            <span class="mac-left"><svg width="12" height="13" viewBox="0 0 24 24"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+            <b>Heatglass</b>
+            <span class="mac-menus" data-i18n-html="macMenu"><span>Ablage</span><span>Bearbeiten</span><span>Darstellung</span><span>Fenster</span><span>Hilfe</span></span></span>
+            <span class="mac-status">
+              <svg class="mac-more" width="6" height="9" viewBox="0 0 12 20"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M10 2 2 10l8 8"/></svg>
+              <span class="mac-battery"><span data-i18n="n100">100 %</span><svg width="18" height="9" viewBox="0 0 36 18"><rect x="1" y="1" width="30" height="16" rx="5" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-width="2"/><rect x="4" y="4" width="24" height="10" rx="2.5" fill="currentColor"/><path fill="currentColor" fill-opacity=".6" d="M33 6c1.600.5 2.500 1.500 2.500 3S34.600 11.500 33 12z"/><path fill="currentColor" stroke="#000" stroke-opacity=".75" stroke-width="1.500" d="M18.500 0 11 10h4l-2 8 8-10.500h-4.200z"/></svg></span>
+              <svg class="mac-cc" width="12" height="11" viewBox="0 0 24 22"><rect x="1" y="1" width="22" height="8.500" rx="4.250" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="5.250" r="2.600" fill="currentColor"/><path fill="currentColor" fill-rule="evenodd" d="M4.750 12h14.500a4.750 4.750 0 0 1 0 9.500H4.750a4.750 4.750 0 0 1 0-9.500zm13.250 2.100a2.600 2.600 0 1 0 0 5.200 2.600 2.600 0 0 0 0-5.200z"/></svg>
+              <span class="mac-date" data-date></span>
+              <span data-clock>14:09</span>
+            </span>
+          </div>
+          <figure class="mac-stage"><div class="mac-app" data-tour-app>
+            <img class="shot is-on" data-page="window" data-img="window" src="/img/window-de.webp" srcset="/img/window-de-800.webp 800w, /img/window-de-1200.webp 1200w, /img/window-de.webp 1800w" sizes="(max-width: 640px) 200vw, (max-width: 980px) 110vw, 900px" width="1800" height="1122" fetchpriority="high"
+           data-i18n-alt="altWindow" alt="Das Heatglass-Fenster: eine nach Temperatur eingefärbte Zeichnung des Inneren eines MacBook Pro, daneben die Apps, die Wärme erzeugen, die Lüfter und die Batterie.">
+            <!-- Görüntüdeki fanlar görüntüdeki gerçek devirle orantılı döner (4000 dev/dk = saniyede 1 tur; bkz. style.css).
+                 Kanatlar görüntünün üstünde döner; fanlara değen etiketler sabit bir üst katmandır. İç görünümün iki fanı
+                 uygulamanın 3B sahnesinden alınan perspektifle (matrix3d) görüntünün kendi 2240 px düzleminde kurulur. -->
+            <div class="fan-live" aria-hidden="true">
+              <div class="fan-stage"><span class="fan3d" data-f="1" style="transform:matrix3d(0.6988615395,2.33482e-07,0,3.92e-10,-0.177103329,0.5086993905,0,-0.000164441361,0,0,1.0,0,760.624097,534.421614,0,1.0)"><img src="/img/fan-3l.webp" alt="" decoding="async"></span><span class="fan3d" data-f="2" style="transform:matrix3d(0.698860641,-2.3348e-07,0,-3.92e-10,-0.1771033485,0.50869935,0,-0.000164441348,0,0,1.0,0,1253.60367,534.421618,0,1.0)"><img src="/img/fan-3r.webp" alt="" decoding="async"></span></div>
+              <span class="fan" data-f="1" style="--x:79.9107;--y:41.6964;--d:4.4643;--m:matrix(1,0,0,1,0,0)"><img src="/img/fan-cl.webp" alt="" decoding="async"></span>
+              <span class="fan" data-f="2" style="--x:90.4464;--y:41.6964;--d:4.4643;--m:matrix(1,0,0,1,0,0)"><img src="/img/fan-cr.webp" alt="" decoding="async"></span>
+              <img class="fan-lab" data-img="fan-3l" src="/img/fan-3l-de.webp" alt="" decoding="async" style="--x:36.4286;--y:28.8393;--w:7.0536">
+              <img class="fan-lab" data-img="fan-3r" src="/img/fan-3r-de.webp" alt="" decoding="async" style="--x:58.6161;--y:22.3661;--w:7.8571">
+            </div>
+          </div></figure>
+          <div class="notch-panel notch-hero" data-tour-notch aria-hidden="true">
+            <div class="notch-bar">
+              <span class="notch-temp" data-i18n="hT">113°</span>
+              <span class="notch-app"><img src="/img/app-python.webp" width="27" height="27" alt=""><b data-i18n="hA">87 %</b></span>
+            </div>
+            <div class="notch-more"><div>
+              <ul class="notch-tiles">
+                <li><b style="color:#f0574b" data-i18n="hT">113°</b><span data-i18n="nChip">Chip</span></li>
+                <li><b style="color:#ee722c" data-i18n="hG">71°</b><span data-i18n="nGpu">GPU</span></li>
+                <li><b style="color:#259798" data-i18n="hS">36°</b><span>SSD</span></li>
+                <li><b style="color:#388ade" data-i18n="hB">30°</b><span data-i18n="nBattery">Batterie</span></li>
+                <li><b data-i18n="hR">7832</b><span data-i18n="nRpm">U/min</span></li>
+              </ul>
+              <p class="notch-head"><span data-i18n="nHeat">Was erzeugt die Wärme?</span><span><span data-i18n="nLoad">Chip-Auslastung</span> <span data-i18n="hL">57 %</span></span></p>
+              <div class="notch-row"><span><img class="ni" src="/img/app-python.webp" alt="">Python <small data-i18n="hP">10 Prozesse</small></span><b data-i18n="hA">87 %</b><i class="w-app"></i></div>
+              <div class="notch-row"><span><span class="ni ni-2"></span><span data-i18n="hN2">Bildschirmdarstellung</span></span><b data-i18n="hM">5 %</b><i class="w-mac"></i></div>
+              <div class="notch-row"><span><span class="ni ni-3"></span><span data-i18n="hN3">Andere Systemdienste</span></span><b data-i18n="hM3">3 %</b><i class="w-3"></i></div>
+            </div></div>
+          </div>
+          <svg class="mac-cursor" data-tour-cursor aria-hidden="true" width="14" height="20" viewBox="0 0 17 24"><path d="M1.5 1.6v17.2l4-3.9 2.6 6.3 3-1.2-2.6-6.2h5.7z" fill="#000" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="mac-base" aria-hidden="true"></div>
+    </div>
+    <div class="hero-now hero-in">
+      <a class="hero-new" href="#notch" data-tour-link><span class="tag" data-tour-tag>Pro</span><span data-tour-label data-i18n="pr10">Notch-Anzeige</span><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="hero-dots" data-tour-dots></div>
+    </div>
+  </div>
+</section>
+
+<!-- Numbers -->
+<section class="stats container" aria-label="Heatglass in numbers">
+  <div class="stat reveal"><p class="stat-num">192</p><p class="stat-label" data-i18n="stat1">Sensoren live auf einem MacBook Pro mit M4 Pro; die Zahl ändert sich, wenn Kerne schlafen</p></div>
+  <div class="stat reveal"><p class="stat-num">2<span>s</span></p><p class="stat-label" data-i18n="stat2">zwischen zwei Messungen, solange Heatglass sichtbar ist; im Hintergrund 4 s</p></div>
+  <div class="stat reveal"><p class="stat-num">5<span>min</span></p><p class="stat-label" data-i18n="stat3">Live-Diagramm für Kerne, Chip, GPU und Batterie</p></div>
+  <div class="stat reveal"><p class="stat-num">0</p><p class="stat-label" data-i18n="stat4">Befehle im Code, die etwas auf Ihren Mac schreiben</p></div>
+</section>
+
+<!-- Why Heatglass: answers "there are free apps, why this one?" -->
+<section class="why container" id="why" aria-labelledby="why-title">
+  <div class="section-head">
+    <h2 class="reveal" id="why-title" data-i18n="whyTitle">Warum Heatglass?</h2>
+    <p class="reveal" data-i18n="whyLead">Die meisten Temperatur-Apps zeigen eine Liste von Zahlen. Heatglass zeigt, was sie bedeuten.</p>
+  </div>
+  <div class="why-grid">
+    <a class="why-item reveal" href="#features"><h3 data-i18n="w1">Eine Karte statt einer Liste</h3><p data-i18n="w1d">Jeder Sensor erscheint auf einer Zeichnung genau Ihres Mac. Sie sehen nicht nur, wie warm es ist, sondern wo.</p></a>
+    <a class="why-item reveal" href="#sources"><h3><span data-i18n="w2">Die Ursache, nicht nur die Zahl</span> <span class="tag">Pro</span></h3><p data-i18n="w2d">Apps nach ihrer Last auf dem Chip sortiert. Wenn die Lüfter anlaufen, wissen Sie, was Sie schließen sollten.</p></a>
+    <a class="why-item reveal" href="#safety"><h3 data-i18n="w3">Von Grund auf nur lesend</h3><p data-i18n="w3d">Kein Admin-Passwort, kein Hilfsprogramm, keine Lüftersteuerung. Es kann an Ihrem Mac nichts verändern.</p></a>
+  </div>
+  <figure class="tour-video reveal">
+    <div class="tour-video-frame">
+      <video data-tour-video muted loop playsinline preload="none" poster="/img/tour-poster.webp" width="1600" height="900" aria-describedby="tour-video-cap">
+        <source src="/video/heatglass-tour.mp4" type="video/mp4">
+        <track kind="captions" src="/video/heatglass-tour.en.vtt" srclang="en" label="English">
+      </video>
+      <button class="tour-video-btn" type="button" data-tour-video-btn>
+        <svg class="i-pause" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+        <svg class="i-play" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg>
+        <span class="sr" data-i18n="vPause">Video anhalten</span><span class="sr" data-i18n="vPlay" hidden>Video abspielen</span>
+      </button>
+    </div>
+    <figcaption id="tour-video-cap" data-i18n="vCap">Heatglass in 30 Sekunden: echte Messwerte eines MacBook Pro mit M4 Pro, beschleunigt.</figcaption>
+  </figure>
+</section>
+
+<!-- Feature: inside view -->
+<section class="feature container" id="features">
+  <div class="feature-copy">
+    <h2 class="reveal" data-i18n="f1Title">Ihr Mac, von innen gezeichnet.</h2>
+    <p class="feature-lead reveal" data-i18n="f1Lead">Jedes Bauteil sitzt dort, wo es in Ihrem Modell wirklich liegt, und nimmt die Farbe der Sensoren in seiner Nähe an. Probieren Sie es hier aus: Ziehen Sie die Last und sehen Sie, wie sich die Wärme ausbreitet, die Lüfter anlaufen und alles wieder abkühlt.</p>
+    <ul class="ticks reveal">
+      <li data-i18n="f1a">Lüfter, Heatpipe, Chip, SSD, WLAN und Batterie, platziert für genau Ihr Modell.</li>
+      <li data-i18n="f1b">Farben von 30° kühl bis 100° heiß, direkt aus Live-Messungen.</li>
+      <li data-i18n="f1c">MacBook Air und Pro, iMac, Mac mini und Mac Studio haben jeweils ihre eigene Zeichnung.</li>
+      <li data-i18n="f1d">Ohne Lüfter wie das MacBook Air? Sehen Sie, ob macOS die Leistung begrenzt, um kühl zu bleiben.</li>
+    </ul>
+  </div>
+  <figure class="feature-media media-glow reveal">
+    <div class="sim" data-sim>
+      <canvas class="sim-canvas" role="img" aria-label="Heatglass's inside view of a 14-inch MacBook Pro, heating up and cooling down with the load."></canvas>
+      <img class="shot sim-fallback" data-img="inside" src="/img/inside-de.webp" srcset="/img/inside-de-800.webp 800w, /img/inside-de.webp 1062w" sizes="(max-width: 760px) 100vw, 1100px" width="1062" height="922" loading="lazy"
+           data-i18n-alt="altInside" alt="Die Innenansicht von Heatglass: ein MacBook Pro unter Last, beide Lüfter laufen, der Chip hat 111°.">
+    </div>
+    <div class="sim-controls">
+      <label class="sim-range">
+        <span class="sim-range-top"><span data-i18n="simLoad">Last</span><output data-sim-out>12%</output></span>
+        <input type="range" min="0" max="100" value="12" step="1" data-sim-load>
+      </label>
+      <div class="sim-presets" role="group" aria-label="Load presets">
+        <button type="button" data-sim-preset="auto" aria-pressed="true" data-i18n="simAuto">Automatisch</button>
+        <button type="button" data-sim-preset="5" aria-pressed="false" data-i18n="simIdle">Leerlauf</button>
+        <button type="button" data-sim-preset="30" aria-pressed="false" data-i18n="simWeb">Surfen</button>
+        <button type="button" data-sim-preset="75" aria-pressed="false" data-i18n="simExport">Videoexport</button>
+        <button type="button" data-sim-preset="100" aria-pressed="false" data-i18n="simMax">Volllast</button>
+      </div>
+      <p class="sim-note" data-i18n="simNote">Eine Simulation mit der eigenen Darstellung und Wärmeskala von Heatglass. In der App ist jeder Wert eine Live-Messung.</p>
+    </div>
+  </figure>
+</section>
+
+<!-- Feature: heat sources -->
+<section class="feature feature-flip container" id="sources">
+  <div class="feature-copy">
+    <h2 class="reveal"><span data-i18n="f2Title">Finden Sie heraus, was ihn erwärmt.</span> <span class="tag">Pro</span></h2>
+    <p class="feature-lead reveal" data-i18n="f2Lead">Heatglass addiert die Last jeder App auf dem Chip, Hilfsprozesse eingeschlossen, und sortiert sie. Wenn die Lüfter anlaufen, wissen Sie, welche App Sie schließen sollten.</p>
+    <ul class="ticks reveal">
+      <li data-i18n="f2a">Die CPU- und GPU-Nutzung jeder App, mit Anzahl der Prozesse.</li>
+      <li data-i18n="f2b">macOS selbst wird getrennt gezeigt, damit Sie Ihre Apps vom System unterscheiden.</li>
+    </ul>
+  </div>
+  <figure class="feature-media media-glow media-warm reveal">
+    <img data-img="heat" src="/img/heat-de.webp" srcset="/img/heat-de-800.webp 800w, /img/heat-de-1200.webp 1200w, /img/heat-de.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" width="1600" height="997" loading="lazy"
+         data-i18n-alt="altHeat" alt="Die Seite Wärmequellen in Heatglass: CPU- und GPU-Last, die größte Last und eine Rangliste der Apps mit ihrer CPU- und GPU-Nutzung.">
+  </figure>
+</section>
+
+<!-- Feature: heat history -->
+<section class="feature container" id="history">
+  <div class="feature-copy">
+    <h2 class="reveal"><span data-i18n="f3Title">Wissen, was passiert ist, während Sie weg waren.</span> <span class="tag">Pro</span></h2>
+    <p class="feature-lead reveal" data-i18n="f3Lead">Heatglass speichert 30 Tage Wärme, Minute für Minute, auf Ihrem Mac. Für jede Wärmephase sehen Sie, wann sie war, wie lange sie dauerte, wie heiß es wurde und welche App dahintersteckte.</p>
+    <ul class="ticks reveal">
+      <li data-i18n="f3a">Wärmephasen mit Ursache, Höchsttemperatur, Lüfterdrehzahl und Dauer.</li>
+      <li data-i18n="f3d">Die letzten 24 Stunden, 7 Tage oder 30 Tage, mit gesamter Lüfter- und Drosselungszeit.</li>
+      <li data-i18n="f3b">Eine Mitteilung, sobald macOS Ihren Mac wegen Wärme drosselt, mit der App dahinter.</li>
+      <li data-i18n="f3c">Die Daten verlassen Ihren Mac nie und werden nach 30 Tagen gelöscht.</li>
+    </ul>
+  </div>
+  <figure class="feature-media media-glow media-warm reveal">
+    <img data-img="history" src="/img/history-de.webp" srcset="/img/history-de-800.webp 800w, /img/history-de-1200.webp 1200w, /img/history-de.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" width="1600" height="1143" loading="lazy"
+         data-i18n-alt="altHistory" alt="Der Wärmeverlauf in Heatglass: Spitze 117°, 15 Wärmephasen, 1 Std. 32 Min. Lüfter aktiv, ein nach Temperatur gefärbtes 24-Stunden-Diagramm und die letzten Phasen mit ihrer Ursache.">
+  </figure>
+</section>
+
+<!-- Feature: notch -->
+<section class="feature feature-flip container" id="notch">
+  <div class="feature-copy">
+    <h2 class="reveal"><span data-i18n="f4Title">Live-Wärme, direkt in der Notch.</span> <span class="tag">Pro</span></h2>
+    <p class="feature-lead reveal" data-i18n="f4Lead">Links der Notch steht der heißeste Bereich, rechts die App, die Ihren Mac am stärksten fordert. Zeigen Sie darauf, und der Rest klappt auf.</p>
+    <ul class="ticks reveal">
+      <li data-i18n="f4a">Mit Pro sofort aktiv. Jederzeit in den Einstellungen abschaltbar.</li>
+      <li data-i18n="f4b">Beim Zeigen: die wichtigsten Bereiche, die Lüfterdrehzahl und die größten Lasten.</li>
+      <li data-i18n="f4c">Keine Notch? Dann sitzt sie oben in der Bildschirmmitte.</li>
+    </ul>
+  </div>
+  <figure class="feature-media media-glow media-warm reveal">
+    <div class="notch-screen" role="img" aria-label="Heatglass in the notch of a MacBook: 115° on the left, the app with the biggest load on the right, and the details open below.">
+      <div class="notch-panel" aria-hidden="true">
+        <div class="notch-bar">
+          <span class="notch-temp" style="color:#f0574b">115°</span>
+          <span class="notch-app"><img src="/img/app-python.webp" width="27" height="27" alt=""><b data-i18n="nA">88 %</b></span>
+        </div>
+        <div class="notch-more"><div>
+          <ul class="notch-tiles">
+            <li><b style="color:#f0574b">115°</b><span data-i18n="nChip">Chip</span></li>
+            <li><b style="color:#ee722c">76°</b><span data-i18n="nGpu">GPU</span></li>
+            <li><b style="color:#259798">34°</b><span>SSD</span></li>
+            <li><b style="color:#388ade">30°</b><span data-i18n="nBattery">Batterie</span></li>
+            <li><b>4493</b><span data-i18n="nRpm">U/min</span></li>
+          </ul>
+          <p class="notch-head"><span data-i18n="nHeat">Was erzeugt die Wärme?</span><span><span data-i18n="nLoad">Chip-Auslastung</span> <span data-i18n="nL">57 %</span></span></p>
+          <div class="notch-row"><span><img class="ni" src="/img/app-python.webp" alt="">Python <small data-i18n="nProc">12 Prozesse</small></span><b data-i18n="nA">88 %</b><i style="--w:88%"></i></div>
+          <div class="notch-row"><span><span class="ni ni-screen"></span><span data-i18n="nScreen">Bildschirmdarstellung</span></span><b data-i18n="nM2">6 %</b><i style="--w:6%"></i></div>
+          <div class="notch-row"><span><span class="ni ni-gear"></span><span data-i18n="nSystem">Andere Systemdienste</span></span><b data-i18n="nM3">4 %</b><i style="--w:4%"></i></div>
+        </div></div>
+      </div>
+    </div>
+  </figure>
+</section>
+
+<!-- Bento -->
+<section class="bento-section container" id="everything">
+  <div class="section-head">
+    <h2 class="reveal" data-i18n="bentoTitle">Alles, was die Sensoren wissen.</h2>
+    <p class="reveal" data-i18n="bentoLead">Im Fenster, in der Menüleiste, auf dem Schreibtisch und als Mitteilung, wenn es darauf ankommt.</p>
+  </div>
+  <div class="bento">
+    <article class="card card-sensors reveal" data-spot>
+      <div class="card-text">
+        <h3 data-i18n="bSensors">Jeder Sensor, live</h3>
+        <p data-i18n="bSensorsD">Nach Bereich gruppiert oder nach Temperatur sortiert, jeder mit aktuellem Wert, Tiefst- und Höchstwert. In °C oder °F.</p>
+      </div>
+      <img class="card-img card-img-bleed" data-img="sensors" src="/img/sensors-de.webp" srcset="/img/sensors-de-800.webp 800w, /img/sensors-de-1200.webp 1200w, /img/sensors-de.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" width="1600" height="1114" loading="lazy" data-i18n-alt="altSensors" alt="Die Sensorseite von Heatglass mit den Sensoren der Spannungswandler: aktueller, niedrigster und höchster Wert.">
+    </article>
+    <article class="card card-menubar reveal" data-spot>
+      <div class="card-text">
+        <h3 data-i18n="bMenu">In der Menüleiste</h3>
+        <p data-i18n="bMenuD">Eine Zahl neben der Uhr, die Sie wählen: wärmster Bereich, Leistungskerne, GPU oder Lüfterdrehzahl. Ein Klick zeigt die wichtigsten Bereiche und jeden Lüfter. Auf Wunsch ausblendbar.</p>
+      </div>
+      <img class="card-img card-img-center" data-img="menubar" src="/img/menubar-de.webp" width="618" height="656" loading="lazy" data-i18n-alt="altMenubar" alt="Das Menüleisten-Panel von Heatglass mit dem heißesten Bereich, den wichtigsten Bereichen und beiden Lüftern.">
+    </article>
+    <article class="card card-battery reveal" data-spot>
+      <div class="card-text">
+        <h3 data-i18n="bBattery">Batteriezustand</h3>
+        <p data-i18n="bBatteryD">Ladezyklen, Kapazität, Spannung, Leistungsfluss, Temperaturen über die Lebensdauer und jede Zelle, von macOS und dem Batterie-Controller.</p>
+      </div>
+      <img class="card-img card-img-bleed" data-img="battery" src="/img/battery-de.webp" srcset="/img/battery-de-800.webp 800w, /img/battery-de-1200.webp 1200w, /img/battery-de.webp 1600w" sizes="(max-width: 760px) 100vw, 1100px" width="1600" height="1114" loading="lazy" data-i18n-alt="altBattery" alt="Die Batterieseite von Heatglass: Ladung, maximale Kapazität, Ladezyklen, Kapazität und Leistungsdaten.">
+    </article>
+    <article class="card card-widget reveal" data-spot>
+      <div class="card-text">
+        <h3><span data-i18n="bWidget">Auf dem Schreibtisch</span> <span class="tag">Pro</span></h3>
+        <p data-i18n="bWidgetD">Der wärmste Bereich und der thermische Zustand in zwei Größen, auch bei geschlossenem Fenster.</p>
+      </div>
+      <div class="widget-pair">
+        <img data-img="widget-small" src="/img/widget-small-de.webp" width="340" height="340" loading="lazy" data-i18n-alt="altWidgetS" alt="Kleines Heatglass-Widget mit 112° für die Leistungskerne.">
+        <img data-img="widget-medium" src="/img/widget-medium-de.webp" width="728" height="340" loading="lazy" data-i18n-alt="altWidgetM" alt="Mittleres Heatglass-Widget mit dem heißesten Bereich und den vier nächsten Bereichen.">
+      </div>
+    </article>
+    <article class="card card-alert reveal" data-spot>
+      <div class="card-text">
+        <h3><span data-i18n="bAlert">Wärmewarnungen</span> <span class="tag">Pro</span></h3>
+        <p data-i18n="bAlertD">Eine Mitteilung, wenn macOS Ihren Mac drosselt, der thermische Zustand ernst wird oder der wärmste Bereich Ihre Grenze (80° bis 110°) überschreitet.</p>
+      </div>
+      <div class="notif" role="img" aria-label="A Heatglass notification: Your Mac is heating up.">
+        <img src="/img/icon.webp" width="38" height="38" alt="">
+        <div>
+          <p class="notif-top"><strong>Heatglass</strong><span data-i18n="now">jetzt</span></p>
+          <p class="notif-title" data-i18n="nTitle">Ihr Mac wird warm</p>
+          <p class="notif-body" data-i18n="nBody">Thermischer Zustand: Ernst. macOS kann die Leistung drosseln; schwere Arbeit eine Weile zu reduzieren hilft.</p>
+        </div>
+      </div>
+    </article>
+    <article class="card card-batheat reveal" data-spot>
+      <div class="card-text">
+        <h3><span data-i18n="bBatHeat">Akku-Wärmebericht</span> <span class="tag">Pro</span></h3>
+        <p data-i18n="bBatHeatD">Wie lange Ihr Akku in 30 Tagen über 35° und 40° lag, wie viel davon beim Laden und welche App ihn erwärmt hat.</p>
+      </div>
+      <img class="card-img card-img-inset" data-img="batheat" src="/img/batheat-de.webp" srcset="/img/batheat-de-800.webp 800w, /img/batheat-de-1200.webp 1200w, /img/batheat-de.webp 1752w" sizes="(max-width: 760px) 100vw, 1100px" width="1752" height="331" loading="lazy" data-i18n-alt="altBatHeat" alt="Der Batterie-Wärmebericht von Heatglass für diesen Mac: in 30 Tagen 0 Min. über 35° und 40°, Höchstwert 31°.">
+    </article>
+    <article class="card card-bag reveal" data-spot>
+      <div class="card-text">
+        <h3><span data-i18n="bBag">Taschenalarm</span> <span class="tag">Pro</span></h3>
+        <p data-i18n="bBagD">Deckel zu, aber der Mac schläft nicht und wird warm? Sie erfahren es sofort und sehen beim Öffnen eine Zusammenfassung.</p>
+      </div>
+      <div class="notif" role="img" aria-label="A Heatglass notification: Lid closed, but your Mac is still awake.">
+        <img src="/img/icon.webp" width="38" height="38" alt="">
+        <div>
+          <p class="notif-top"><strong>Heatglass</strong><span data-i18n="now">jetzt</span></p>
+          <p class="notif-title" data-i18n="nBagTitle">Deckel zu, aber Ihr Mac schläft nicht</p>
+          <p class="notif-body" data-i18n="nBagBody">Er wird warm: 68°. Größte Last: Python. Ist er in einer Tasche, nehmen Sie ihn heraus und lassen Sie ihn schlafen.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Interactive: is it normal? -->
+<section class="normal container" id="normal">
+  <div class="normal-card reveal">
+    <div class="normal-head">
+      <h2 data-i18n="normalTitle">Ist diese Temperatur normal?</h2>
+      <p data-i18n="normalLead">Ziehen Sie auf den Wert, den Sie gesehen haben. Die eigene Skala von Heatglass sagt Ihnen, was er bedeutet.</p>
+    </div>
+    <div class="normal-body">
+      <p class="temp"><span data-temp-num>58</span><span class="temp-unit">°C</span></p>
+      <div class="normal-right">
+        <p class="verdict-title" data-verdict-title>Alltag</p>
+        <p class="verdict" data-verdict>Surfen, E-Mail und Videos halten einen Mac mit Apple Silicon zwischen 45° und 70°. Nichts zu tun.</p>
+      </div>
+    </div>
+    <label class="range">
+      <span class="sr" data-i18n="sliderLabel">Wärmster Bereich</span>
+      <input type="range" min="30" max="105" value="58" step="1" data-temp>
+      <span class="range-scale" aria-hidden="true"><span>30°</span><span>50°</span><span>70°</span><span>90°</span><span>105°</span></span>
+    </label>
+    <div class="zones" aria-hidden="true">
+      <span class="zone" data-zone="idle"><b data-i18n="zIdle">Leerlauf</b> 35–50°</span>
+      <span class="zone" data-zone="everyday"><b data-i18n="zEveryday">Alltag</b> 45–70°</span>
+      <span class="zone" data-zone="heavy"><b data-i18n="zHeavy">Hohe Last</b> 80–100°</span>
+    </div>
+  </div>
+</section>
+
+<!-- Read-only -->
+<section class="safety container" id="safety">
+  <div class="safety-copy">
+    <h2 class="reveal" data-i18n="sTitle">Nur lesend, bis in den Code.</h2>
+    <p class="feature-lead reveal" data-i18n="sLead">Heatglass spricht mit dem Systemcontroller Ihres Mac über drei Lesebefehle. Der Schreibbefehl fehlt nicht aus Versehen: Er wurde nie geschrieben.</p>
+    <ul class="pillars reveal">
+      <li><b data-i18n="p1">Kein Administratorpasswort</b><span data-i18n="p1d">Läuft mit Ihren Rechten. Kein Hilfsprogramm, kein Root.</span></li>
+      <li><b data-i18n="p2">Kein Tracking</b><span data-i18n="p2d">Keine Analyse, kein Konto. Die Messwerte bleiben auf Ihrem Mac.</span></li>
+      <li><b data-i18n="p3">Keine Lüftersteuerung</b><span data-i18n="p3d">Lüfterdrehzahlen und Grenzen bleiben bei macOS.</span></li>
+      <li><b data-i18n="p4">Keine Überraschungen</b><span data-i18n="p4d">Startet bei der Anmeldung nur, wenn Sie das einschalten.</span></li>
+    </ul>
+  </div>
+  <figure class="code reveal">
+    <div class="code-bar" aria-hidden="true"><i></i><i></i><i></i><span>SMCReader.swift</span></div>
+<pre><code><span class="k">private enum</span> <span class="t">Command</span>: <span class="t">UInt8</span> {
+    <span class="k">case</span> readKey         = <span class="n">5</span>
+    <span class="k">case</span> getKeyFromIndex = <span class="n">8</span>
+    <span class="k">case</span> getKeyInfo      = <span class="n">9</span>
+    <span class="c">// 6 (writeKey) intentionally absent.</span>
+}</code></pre>
+    <figcaption data-i18n="codeCap">Aus dem Sensormodul von Heatglass. Ohne Schreibbefehl kann der Code Ihren Mac nicht bitten, etwas zu ändern.</figcaption>
+  </figure>
+</section>
+
+<!-- Pricing -->
+<section class="pricing container" id="pricing">
+  <div class="section-head section-head-center">
+    <h2 class="reveal" data-i18n="priceTitle">Kostenlos nutzen. Pro, wenn Sie es brauchen.</h2>
+    <p class="reveal" data-i18n="priceLead">Kein Abo. Einmal zahlen, behalten.</p>
+  </div>
+  <div class="plans">
+    <article class="plan reveal">
+      <h3 data-i18n="freeName">Kostenlos</h3>
+      <p class="plan-for" data-i18n="freeFor">Sehen, was im Inneren passiert.</p>
+      <p class="plan-price">$0</p>
+      <ul class="ticks">
+        <li data-i18n="fr1">Wärmekarte der Innenansicht</li>
+        <li data-i18n="fr2">Jeder Sensor, live</li>
+        <li data-i18n="fr3">Batteriezustand</li>
+        <li data-i18n="fr4">Die letzten fünf Minuten als Diagramm</li>
+        <li data-i18n="fr5">Wert in der Menüleiste</li>
+        <li data-i18n="fr6">Updates mit einem Klick in der App</li>
+      </ul>
+      <a class="btn btn-outline btn-lg" data-download href="https://github.com/YusufsKaygusuz/Heatglass-releases/releases/latest" data-i18n="freeBtn">Laden</a>
+    </article>
+    <article class="plan plan-pro reveal">
+      <h3>Pro</h3>
+      <p class="plan-for" data-i18n="proFor">Wissen, was es verursacht.</p>
+      <p class="plan-price"><span data-price>$19.99</span><span class="plan-once" data-i18n="once">einmalig</span></p>
+      <p class="launch-note" data-launch hidden></p>
+      <ul class="ticks">
+        <li data-i18n="pr1">Alles aus Kostenlos</li>
+        <li data-i18n="pr2">Wärmequellen nach App</li>
+        <li data-i18n="pr7">30 Tage Wärmeverlauf</li>
+        <li data-i18n="pr3">Wärme- und Drosselungswarnungen</li>
+        <li data-i18n="pr8">Taschenalarm</li>
+        <li data-i18n="pr9">Akku-Wärmebericht</li>
+        <li data-i18n="pr10">Notch-Anzeige</li>
+        <li data-i18n="pr4">Schreibtisch-Widget</li>
+        <li data-i18n="pr5">Ohne Schlüssel: schaltet sich auf Ihrem Mac selbst ein</li>
+        <li data-i18n="pr6">Updates inklusive</li>
+      </ul>
+      <a class="btn btn-primary btn-lg" data-buy data-download href="https://github.com/YusufsKaygusuz/Heatglass-releases/releases/latest" data-i18n="proBtn">In der App kaufen</a>
+    </article>
+  </div>
+  <div class="plans-notes">
+    <p class="plan-note" data-i18n="proNote">Pro wird in Heatglass gekauft (Einstellungen → Heatglass Pro) und schaltet sich auf diesem Mac von selbst ein. Kein Abo; sichere Bezahlung über Polar, Steuern inklusive, wo sie anfallen.</p>
+    <p class="plan-note plan-legal" data-i18n-html="proLegal">Pro wird sofort nach der Zahlung aktiviert; Käufe sind daher nicht erstattungsfähig. <a href="/legal.html#refunds">Bedingungen und Erstattung</a></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq container" id="faq">
+  <div class="section-head">
+    <h2 class="reveal" data-i18n="faqTitle">Fragen und Antworten.</h2>
+  </div>
+  <dl class="faq-grid">
+    <div class="qa reveal"><dt data-i18n="q1">Wie zeige ich die Temperatur meines Mac an?</dt><dd data-i18n="a1">Öffnen Sie Heatglass. Der heißeste Bereich steht in der Menüleiste neben der Uhr, und das Fenster zeigt jeden Sensor, die Lüfter und die Batterie live auf einer Zeichnung des Inneren Ihres Mac. Kostenlos.</dd></div>
+    <div class="qa reveal"><dt data-i18n="q2">Auf welchen Macs läuft es?</dt><dd data-i18n="a2">Auf Macs mit Apple Silicon (M1 und neuer) mit macOS 14 Sonoma oder neuer. Intel-Macs werden nicht unterstützt. Die App gibt es auf Deutsch, Englisch, Türkisch, Französisch und Spanisch, hell oder dunkel.</dd></div>
+    <div class="qa reveal"><dt data-i18n="q3">Kann es meine Lüfter verändern oder meinem Mac schaden?</dt><dd data-i18n="a3">Nein. Heatglass liest nur Sensoren. Es kann keine Lüfterdrehzahlen oder Grenzen setzen, und macOS lehnt solche Anfragen normaler Apps ohnehin ab.</dd></div>
+    <div class="qa reveal" id="privacy"><dt data-i18n="q4">Was sendet es ins Internet?</dt><dd data-i18n="a4">Beim Start und einmal täglich fragt es GitHub, ob es eine neue Version gibt (abschaltbar), und lädt sie nur, wenn Sie auf Aktualisieren klicken. Mit Pro prüft es Ihre Lizenz beim Start und einmal täglich und sendet nur den Lizenzeintrag und einen Code für Ihren Mac (ein nicht umkehrbarer Hash, nicht die Seriennummer). Diese Website zählt Besuche mit Cloudflare Web Analytics – ohne Cookies, ohne personenbezogene Daten.</dd></div>
+    <div class="qa reveal"><dt data-i18n="q5">Wie kaufe ich Pro?</dt><dd data-i18n="a5">Öffnen Sie in Heatglass Einstellungen → Heatglass Pro und klicken Sie auf Pro kaufen. Bezahlen Sie auf der Seite von Polar; danach schaltet sich Pro auf diesem Mac von selbst ein. Es gibt keinen Schlüssel zum Kopieren.</dd></div>
+    <div class="qa reveal"><dt data-i18n="q6">Ich habe einen neuen Mac. Kann ich Pro umziehen?</dt><dd data-i18n="a6">Ja, selbst. Wählen Sie auf dem neuen Mac unter Einstellungen → Heatglass Pro „Von einem anderen Mac übertragen“ und fügen Sie Ihren Lizenzschlüssel ein; er steht auf dem alten Mac unter Einstellungen → Heatglass Pro. Danach schaltet sich Pro auf dem alten Mac ab. Bei einer Neuinstallation von macOS auf demselben Mac ist das nicht nötig: Pro kommt von selbst zurück.</dd></div>
+    <div class="qa reveal"><dt data-i18n="q7">Wer wickelt die Zahlung ab?</dt><dd data-i18n="a7">Polar als Händler (Merchant of Record). Polar verarbeitet die Karte, berechnet die richtige Steuer für Ihr Land und stellt die Rechnung aus.</dd></div>
+    <div class="qa reveal"><dt data-i18n="q9">Warum wird mein MacBook heiß?</dt><dd data-i18n="a9">Meist hält eine einzige App den Chip beschäftigt: ein Browser-Tab, eine Synchronisierung, ein Export. Heatglass Pro ordnet die Apps nach ihrem Anteil an der Last, so ist die Ursache sofort klar. Wärme allein ist bei Apple Silicon normal; die Skala oben zeigt, was üblich ist.</dd></div>
+    <div class="qa reveal"><dt data-i18n="q8">Etwas stimmt nicht. Wo frage ich?</dt><dd><a class="link" href="/support.html" data-i18n="a8">Sehen Sie auf der Support-Seite nach oder schreiben Sie an support@heatglass.app.</a></dd></div>
+  </dl>
+</section>
+
+<!-- Final call -->
+<section class="final">
+  <div class="final-glow" aria-hidden="true"></div>
+  <div class="container final-inner">
+    <img class="final-icon reveal" src="/img/icon.webp" width="96" height="96" alt="">
+    <h2 class="reveal" data-i18n="finalTitle">Schauen Sie in Ihren Mac.</h2>
+    <p class="reveal" data-i18n="finalLead">Kostenlos zum Laden. In Sekunden bereit.</p>
+    <div class="hero-cta hero-cta-center reveal">
+      <a class="btn btn-primary btn-lg" data-download href="https://github.com/YusufsKaygusuz/Heatglass-releases/releases/latest" data-i18n="heroDownload">Kostenlos laden</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<!-- Fixed download bar at the bottom of the screen -->
+<div class="dock" data-dock>
+  <div class="dock-inner">
+    <a class="dock-btn" data-download href="https://github.com/YusufsKaygusuz/Heatglass-releases/releases/latest">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+      <span data-i18n="dockBtn">Für Mac laden</span>
+    </a>
+    <a class="dock-pro" href="#pricing" data-dock-pro>
+      <span class="dock-pro-label">Pro <span data-price>$19.99</span></span>
+      <span class="dock-timer" data-dock-timer hidden></span>
+    </a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="/img/icon.webp" width="24" height="24" alt="">
+      <span>Heatglass</span>
+      <span class="muted">© 2026 Heatglass</span>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a data-download href="https://github.com/YusufsKaygusuz/Heatglass-releases/releases/latest" data-i18n="fDownload">Laden</a>
+      <a data-portal href="#faq" data-i18n="fPortal">Lizenz verwalten</a>
+      <a href="/support.html" data-i18n="fSupport">Support</a>
+      <a href="/legal.html#privacy" data-i18n="fPrivacy">Datenschutz</a>
+      <a href="/legal.html#terms" data-i18n="fTerms">Bedingungen</a>
+    </nav>
+    <nav class="footer-langs" aria-label="Languages">
+      <a href="/" hreflang="en" lang="en">English</a>
+      <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+    </nav>
+    <div class="footer-pay">
+      <p class="footer-note muted" data-i18n="fNote">Zahlungen werden von Polar abgewickelt, unserem Händler (Merchant of Record).</p>
+      <ul class="pay-methods" role="list" aria-label="Accepted payment methods">
+        <li><span class="pay pay-visa" role="img" aria-label="Visa"></span></li>
+        <li><span class="pay pay-mastercard" role="img" aria-label="Mastercard"></span></li>
+        <li><span class="pay pay-amex" role="img" aria-label="American Express"></span></li>
+        <li><span class="pay pay-applepay" role="img" aria-label="Apple Pay"></span></li>
+        <li><span class="pay pay-googlepay" role="img" aria-label="Google Pay"></span></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- After a download starts: three install steps (desktop only; phones get "Send to my Mac"). -->
+<dialog class="install" data-install aria-labelledby="install-title">
+  <form method="dialog"><button class="install-close" type="submit"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg><span class="sr" data-i18n="iClose">Schließen</span></button></form>
+  <img class="install-icon" src="/img/icon.webp" width="52" height="52" alt="">
+  <h2 id="install-title" data-i18n="iTitle">Ihr Download hat begonnen</h2>
+  <p class="install-lead" data-i18n="iLead">In drei Schritten läuft Heatglass:</p>
+  <ol class="install-steps">
+    <li><b data-i18n="i1">In „Programme“ ziehen</b><span data-i18n="i1d">Öffnen Sie das Heatglass-Image in „Downloads“ und ziehen Sie Heatglass auf den Ordner „Programme“.</span></li>
+    <li><b data-i18n="i2">Öffnen</b><span data-i18n-html="i2d">Öffnen Sie Heatglass aus „Programme“. Fragt macOS nach, weil die App aus dem Internet stammt, klicken Sie auf <strong>Öffnen</strong>.</span></li>
+    <li><b data-i18n="i3">In die Menüleiste schauen</b><span data-i18n="i3d">Nach der kurzen Einführung steht der wärmste Bereich neben der Uhr. Ein Klick zeigt die Hauptbereiche und die Lüfter.</span></li>
+  </ol>
+  <p class="install-foot"><span data-i18n="iRetry">Download nicht gestartet?</span> <a data-download-retry href="https://github.com/YusufsKaygusuz/Heatglass-releases/releases/latest" data-i18n="iRetryLink">Erneut versuchen</a> · <a href="/support.html" data-i18n="iHelp">Support</a></p>
+</dialog>
+
+<script src="/inside-layout.js?v=20261205135215"></script>
+<script src="/i18n.js?v=20261205135215"></script>
+<script src="/inside.js?v=20261205135215"></script>
+<script src="/app.js?v=20261205135215"></script>
+<!-- Cloudflare Web Analytics: çerezsiz ziyaret sayımı (kişisel veri yok). type=module, sayfayı bekletmez. -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b60834dbe1fe4186a39d3a658aab35a6"}'></script>
+</body>
+</html>
